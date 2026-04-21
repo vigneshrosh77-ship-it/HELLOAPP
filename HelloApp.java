@@ -1,21 +1,14 @@
 public class HelloApp {
     public static void main(String[] args) {
 
-        String result;
+        String names;
 
         if (args.length == 0) {
-            result = "World";
+            names = "World";
         } else {
-            StringBuilder nameBuilder = new StringBuilder();
-
-            for (String name : args) {
-                nameBuilder.append(name).append(", ");
-            }
-
-            // Remove trailing ", "
-            result = nameBuilder.substring(0, nameBuilder.length() - 2);
+            names = String.join(", ", args);
         }
 
-        System.out.println("Hello, " + result + "!");
+        System.out.println("Hello, " + names + "!");
     }
 }
